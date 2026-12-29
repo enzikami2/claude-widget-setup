@@ -11,3 +11,5 @@ Setup downloads these from their official pages. None of them are stored in this
 | [python-sounddevice](https://pypi.org/project/sounddevice/) | The microphone | MIT |
 
 Every other Python package, with its exact version, is in `files/requirements.txt`. The widget program in the release also contains Microsoft's .NET 9 runtime (MIT).
+
+The smart home examples use [androidtvremote2](https://github.com/tronikos/androidtvremote2) (Apache-2.0), [pylutron-caseta](https://github.com/gurumitts/pylutron-caseta) (Apache-2.0) and [TinyTuya](https://github.com/jasonacox/tinytuya) (MIT). You install those only if you use them.

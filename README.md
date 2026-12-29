@@ -2,7 +2,7 @@
 
 Talk to [Claude Code](https://code.claude.com/docs) out loud on Windows. A small glowing shape floats on your desktop, listens for **"Hey, Claude"**, sends what you say when you stop talking, and reads the answer back to you.
 
-![The widget resting on the desktop](docs/widget.png)
+![The widget resting, listening, working, talking, then turning gray](docs/widget.gif)
 
 *This is an unofficial hobby project. It is not made or endorsed by Anthropic.*
 
@@ -13,7 +13,22 @@ Talk to [Claude Code](https://code.claude.com/docs) out loud on Windows. A small
 - **It answers out loud.** Long answers are shortened when spoken, and the full text stays in the terminal.
 - **It listens again after asking you a question,** so you can just answer.
 - **It turns down music and other apps** while you talk.
-- **It shows what is going on:** blue is listening, swirling is working, and gray is not connected. Each reply of the day adds a star.
+- **It shows what is going on** with its color, shape and stars ([see below](#what-its-looks-mean)).
+- **It can run your home,** once you connect your devices: "Turn off the lights", "Open Netflix" ([examples](#connect-your-smart-home)).
+
+## What its looks mean
+
+| | | |
+|:-:|---|---|
+| <img src="docs/resting.png" width="110" alt="Straight orange arms"> | **Resting** | Straight orange arms, drifting slowly. |
+| <img src="docs/listening.png" width="110" alt="Blue arms with rings"> | **Listening** | It turns blue, and rings gather inward. When your message is sent, a drop of ink falls in. |
+| <img src="docs/working.png" width="110" alt="Curved arms over dark ink"> | **Working** | The arms curve and spin, and ink swirls behind them. Each bead around the edge is one step finished. |
+| <img src="docs/talking.png" width="110" alt="A ring of small lines around bright arms"> | **Talking** | The ring of small lines jumps with the voice. |
+| <img src="docs/gray.png" width="110" alt="Gray arms"> | **Not connected** | Claude Code is closed, or the internet is down. |
+
+**The constellation is your day with Claude.** Each time Claude finishes a reply, a new star flares up, and a line joins it to the one before. The sky starts empty every morning and fills up to 24 stars. To hide it, right-click and untick **Show today's stars**.
+
+**The small blue dot** at the bottom means the microphone is on, waiting for "Hey, Claude". It stays blue even when the rest is gray.
 
 ## What you need
 
@@ -58,6 +73,57 @@ Windows may warn that it doesn't recognize the program, because it isn't signed 
 | Quiet the voice | Type `quiet`, `voice off` or `voice on` in the terminal |
 
 You can minimize the terminal, but don't close it: that is where Claude runs.
+
+## Connect your smart home
+
+The widget has no smart home features of its own. It doesn't need any: Claude Code can run small programs on your computer, and many devices can be controlled that way. Once one is connected, you just talk.
+
+| You say | What happens |
+|---|---|
+| "Turn off the lights" | Every connected light goes off |
+| "Dim the living room to 30 percent" | Only those bulbs change |
+| "Turn on the TV and open Netflix" | The TV wakes up and opens the app |
+| "TV volume to 20" | It goes to exactly 20 |
+| "Pause the music" | Whatever is playing on the computer pauses |
+| "When I say movie night, dim the lights to 20 and turn on the TV" | Claude remembers it for next time |
+
+### What can be connected
+
+**Ready-made here,** in [`examples/smart-home`](examples/smart-home), and tried on real devices:
+
+| Device | What it can do |
+|---|---|
+| TVs with Google TV or Android TV (Sony, TCL, Hisense and others) | On, off, volume, apps, a chosen Netflix show, remote buttons |
+| Lutron Caseta dimmers and switches, with their Smart Bridge | On, off, brightness |
+| Wi-Fi bulbs from the Smart Life or Tuya Smart app | On, off, brightness, warm or cool white |
+| Music and volume on the Windows PC | Play, pause, next, start again, volume for each app |
+
+**Should be possible, but not tried here.** Free programs exist for all of these, and Claude can set one up with you:
+
+| Works inside your home | Needs the maker's online service |
+|---|---|
+| Philips Hue, LIFX, WiZ, TP-Link Kasa and Tapo, Shelly, Matter devices | Google Nest thermostats (Google charges a one-time $5 fee) |
+| LG, Samsung and Roku TVs | ecobee thermostats |
+| Sonos speakers | |
+
+If you already use [Home Assistant](https://www.home-assistant.io), connect Claude to that instead, and it can reach everything there at once.
+
+### How to connect one
+
+Tell Claude what you have, in your own words. For example:
+
+> I have a Sony TV with Google TV. Please set it up using the examples in github.com/enzikami2/claude-widget-setup, under examples/smart-home.
+
+> I have Philips Hue lights. Find out how to control them from this computer, and tell me what you'd install before you do.
+
+Most devices then ask you to prove that you're in the room, with a code on the TV or a button on the bridge. After that, tell Claude the names you use, such as "living room" for three bulbs, and ask it to remember them.
+
+### Keep it safe
+
+- **Don't connect locks, garage doors, alarms, ovens or heaters.** Anyone the microphone can hear could use them, even through a window or from a video.
+- **Type passwords and codes yourself,** into the device's own page or window. Don't say them out loud or paste them into the chat.
+- **Keep the `key` folder private.** It holds what lets a computer control your home, so never upload it.
+- **Only connect devices that are yours,** and tell the people you live with.
 
 ## Privacy and safety
 
