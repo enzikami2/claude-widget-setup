@@ -1,0 +1,8 @@
+# built, or downloaded by Setup
+files/widget/bin/
+files/voices/
+files/wake/whisper-base.en/
+source/bin/
+source/obj/
+__pycache__/
+*.zip

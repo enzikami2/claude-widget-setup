@@ -1,0 +1,33 @@
+THE CLAUDE WIDGET
+
+What you need
+  - Windows 10 or 11, 64-bit, with a microphone and speakers
+  - A Claude account that includes Claude Code
+  - Internet, for the setup and for talking to Claude
+
+How to set it up
+  1. Copy this whole folder to the other computer.
+  2. Install Claude Code if it isn't there. Open PowerShell and run:
+         irm https://claude.ai/install.ps1 | iex
+     Then type  claude  and sign in.
+  3. Double-click Setup and answer its questions.
+  4. Double-click the new Claude icon on the desktop.
+
+How to use it
+  - Say "Hey, Claude", or click the widget, then talk. It sends when you stop.
+  - Right-click it for its menu. The mouse wheel changes its size. Drag it anywhere.
+  - Gray means Claude isn't connected. Right-click and choose Open Claude.
+  - The blue dot means the microphone is on, waiting for "Hey, Claude".
+
+Privacy
+  - Waiting for "Hey, Claude" happens only on that computer, and nothing is saved.
+  - After that, what you say goes to Anthropic to be turned into text.
+
+What Setup changes
+  - It makes a folder called Claude in your user folder, and a desktop icon.
+  - It turns on voice in Claude Code's settings, and keeps a copy of the old ones.
+
+To remove it
+  Close the widget, then delete the Claude folder, the desktop icon, and
+  "Claude widget" from the Startup folder (Windows + R, then shell:startup).
+  The Claude folder also holds any files you made in there, so look first.
