@@ -88,3 +88,7 @@ Right-click the widget and choose **Close**. Then delete the `Claude` icon on th
 It was built for one person's computer and has been tested on only that one. If it doesn't work on yours, please open an issue and include the end of `ears.log`.
 
 To build the program yourself, install the .NET 9 SDK and run `source\build.cmd`. Credits for the voice and other parts are in [THIRD-PARTY.md](THIRD-PARTY.md).
+
+## License
+
+[MIT](LICENSE): use it, change it and share it, as long as the credit stays. The parts Setup downloads have their own licenses, listed in [THIRD-PARTY.md](THIRD-PARTY.md).
